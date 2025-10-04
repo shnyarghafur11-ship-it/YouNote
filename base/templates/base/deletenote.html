@@ -1,0 +1,17 @@
+{% extends 'main.html' %}
+{% block content %}
+
+<div style="margin-top: 90px;">
+<form method="POST" action=" ">
+    {% csrf_token %}
+    <p>are you sure you wanna delete '{{objs}}'' ?</p>
+    
+    <input class="deleteconfirm" type="submit" value="confirm">
+    <button onclick="window.history.back()">Back</button>
+
+
+</form>
+</div>
+
+
+{% endblock content %}

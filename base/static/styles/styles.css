@@ -1,0 +1,283 @@
+/* navbar */
+
+.mainnav{
+    /* display: grid;
+    grid-template-columns: 1fr auto 1fr; /* logo | search | logout */
+    /* align-items: center;      */ 
+
+     display: flex;                  /* Use flex for a horizontal layout */
+    justify-content: space-between; /* Logo left, logout right */
+    align-items: center;     
+   position: fixed;
+   top:0;
+   left:0;
+   right:0;
+   height:90px;
+   background-color: white;
+}
+
+.home_main{
+    margin-top: 100px;
+}
+
+.sreach{
+    margin-right:100px;
+     
+}
+
+.logo img {
+    margin-right: -100px;
+    width: 150px;   
+    height: auto;
+    
+    
+}
+.logo img:active{
+    background-color: rgb(218, 191, 191);
+    transition: 0.3s;
+}
+.logo img:hover{
+    opacity: 0.7;
+    transition: 0.3s;
+}
+.logoutlogo:hover{
+    opacity: 0.7;
+    transition: .3s;
+}
+.logoutlogo:active{
+    background-color: rgb(218, 191, 191);
+    transition: .3s;
+}
+
+
+.logoutlogo img {
+    margin-left:150px;
+    width: 70px;   
+    height: auto;
+}
+
+
+
+
+
+.videos{
+    display: grid;
+    grid-template-columns:  repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+.video-item {
+  display: flex;
+  flex-direction: column; /* stack video + title */
+  align-items: center;   /* optional: center the title */
+}
+.video-item iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9; /* this keeps proportions */
+  /* height: 300px;        */
+}
+
+
+.video-item iframe{
+    border-radius: 10px;
+    border-width: 5px;
+    border-color:rgb(237, 218, 221);
+    border-style:initial;
+    width: 150;
+
+}
+
+.video-actions {
+  display: flex;
+  gap: 10px; /* space between buttons */
+  margin-top: 8px;
+  
+}
+
+.deletebutton{
+    background-color: rgb(248, 107, 109);
+    padding: 6px;
+    border-style: solid;
+    border-radius: 7px;
+    border-color: rgb(255, 255, 255);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:white;
+    cursor:pointer;
+}
+
+.deletebutton:hover{
+    opacity: 0.6;
+}
+
+
+.editbutton{
+    background-color: rgb(225, 111, 200);
+    padding: 6px;
+    border-style: solid;
+    border-radius: 7px;
+    border-color: rgb(255, 255, 255);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:white;
+    margin-right:250px;
+    cursor:pointer;
+}
+
+.editbutton:hover{
+    opacity: 0.6;
+}
+
+.create img:hover{
+  opacity: 0.7;
+  transition: 0.3s ease; /* optional, smooth fade */
+}
+
+
+/* create */
+form {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background-color: #d673b0;
+    border-radius: 10px;
+}
+
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight:200;
+    color: rgb(0, 0, 0);
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+input:focus, 
+textarea:focus, 
+select:focus {
+    outline: none;           /* removes the default outline */
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.5)  /* optional: add a subtle glow instead */
+}
+
+form button{
+    padding: 6px;
+    border-radius: 20px;
+    border-style: solid;
+    border-color: #d673b0;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+form button:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+
+}
+
+form input[name="q"] {
+    width: 550px;
+    border: 0.5;
+    border-radius: 40px;
+    padding: 15px 15px;
+    font-size: 15px;
+    transition: 0.3s;
+    color:black;
+    background-color: white;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ccc;
+ 
+}
+.search-but{
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 50px;
+    color: black;
+    
+
+}
+
+.search-but:active {
+  transform: scale(0.9);
+  background-color: #f0f0f0;
+}
+
+.search-but:hover {
+  
+  background-color: #ffffff;
+}
+
+.update-but{
+    background-color: rgb(255, 254, 254);
+    width:70px;
+    border-radius: 15px;
+    border: black solid 0.3;
+    cursor:pointer;
+    color:rgb(0, 0, 0);
+    font-family: 'Times New Roman', Times, serif;
+    font:bold;
+
+}
+
+.update-but:active {
+    background-color: black;
+    color:white;
+    transition-duration: 0.1s;
+}
+
+.update-but:hover {
+    transition: 0.4s;
+    opacity: 0.8;
+}
+
+
+
+
+.cke_editable {
+  background-color: #d36363 !important;
+  color: #000 !important;
+  border: 2px solid #ccc !important;
+  border-radius: 8px !important;
+  padding: 10px !important;
+  font-family: 'Georgia', serif !important;
+  font-size: 16px !important;
+  min-height: 200px !important;
+
+  width:1000px;
+}
+
+.update-from{
+    background-color: #e26bd0;
+    padding:30px 120px;
+    margin-left: 180px;
+
+}
+
+.deleteconfirm{
+    width: 80px;
+    padding: 6px;
+    border-radius: 20px;
+    border-style: solid;
+    border-color: #d673b0;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.deleteconfirm:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+
+}

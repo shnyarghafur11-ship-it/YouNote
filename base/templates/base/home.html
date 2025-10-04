@@ -1,0 +1,68 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block content %}
+<!-- 
+    <div class="create">
+        <a href="{% url 'notePage' %}">
+         <img style="width: 70px; margin-right: 1700px;
+         cursor:pointer;" src="{% static 'images/add-note.png' %}">
+        </a>
+    </div> -->
+      
+
+<div class="home_main">
+    <hr>
+
+        <div class="create">
+        <a href="{% url 'notePage' %}">
+         <img style="width: 70px; margin-right: 1700px;
+         cursor:pointer;" src="{% static 'images/add-note.png' %}">
+        </a>
+    </div>
+      
+
+ 
+      
+
+    <div class="videos">
+      {% for note in videos %}
+       
+            <!-- Embedded video -->
+         <div class="video-item">
+          <iframe width="300" height="auto" 
+            src="{{ note.viedoembed }}" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+         </iframe>
+        
+
+         <!-- Delete button -->
+        <div class="video-action">
+
+        <h3 style="color:rgb(30, 30, 30); font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-weight: 200;
+        font-size: medium;">{{ note.title }}</h3>
+        <a  href="{% url 'deletenote' note.id %}"><button class="deletebutton">Delete</button></a>
+        <a href="{% url 'updatenote' note.id %}"><button class="editbutton">Take Note</button></a>
+        
+        </div>    
+        
+        </div>
+       {% endfor %}
+
+    </div>
+
+    <div>
+       
+    </div>
+        
+    
+</div> {% endblock content %}
+
+
+
+
+
+

@@ -1,0 +1,48 @@
+{% extends 'main.html' %}
+
+{% block content %}
+
+
+<div style="margin-top:90px">
+        <hr>
+    
+    <div class="video" style="margin-left: 180px; ">
+        
+            <!-- Embedded video -->
+    <iframe style="border-radius: 10px;" width="840" height="473"
+
+            src="{{ note.viedoembed }}" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+    </iframe>
+
+    </div> 
+
+
+    
+    <div class="note">
+     <form class="update-from" method="POST" action="" enctype="multipart/form-data"> 
+        <h1 style="color:rgb(0, 0, 0); font:400; font-family:'Times New Roman', Times, serif;">📝take notes:</h1>
+        {% csrf_token %} 
+        <label>Link</label>
+        {{form.videodLink}}
+        
+        <label>Title</label>
+        {{form.title}}
+        {{form.media}}
+        
+        <label>Notes</label>
+        {{form.content}}
+        
+        <input class='update-but' type="submit" value="Confirm">
+
+     </form>
+
+    </div>
+</div>
+
+
+
+
+{% endblock content %}
